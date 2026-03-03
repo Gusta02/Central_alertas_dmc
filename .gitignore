@@ -1,0 +1,9 @@
+.env
+
+env/
+
+app/config/google/credenciais_google.json
+
+app/config/*
+
+*.json
